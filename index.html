@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yeshwanth Reddy CV</title>
+<meta name="description" content="CV of Yeshwanth Reddy, a web and mobile app developer.">
+<meta name="theme-color" content="#04060f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231c1d22'/%3E%3Cpath d='M18 4 7 18h7l-2 10 12-14h-8z' fill='%232f9bff'/%3E%3C/svg%3E">
+<link rel="preload" as="image" type="image/avif" href="/cv/station.avif" fetchpriority="high">
+<link rel="stylesheet" href="/src/cv.css">
+<script>document.documentElement.classList.add('js')</script>
+<script type="speculationrules">{"prefetch":[{"where":{"href_matches":["/*cv.html","/*index.html"]},"eagerness":"moderate"}]}</script>
+</head>
+<body>
+<canvas id="night" class="noprint" aria-hidden="true"></canvas>
+<div id="views" class="noprint" aria-hidden="true"></div>
+
+<!-- The first page: menu on the left, photo and name on the right -->
+<div id="home" class="noprint">
+  <div class="first">
+    <aside>
+      <a class="card" href="#home">Yeshwanth Reddy</a>
+      <nav aria-label="CV sections">
+        <a href="#home" aria-current="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 11 9-8 9 8M5.5 9v12h4.8v-6h3.4v6h4.8V9"/></svg><span>Home</span></a>
+        <a href="#about"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4.5"/><path d="M3.5 21c.6-4.6 3.8-6.5 8.5-6.5s7.9 1.9 8.5 6.5z"/></svg><span>About me</span></a>
+        <a href="#resume"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 4.5h19v15h-19zM6 9h5v5H6zM14 9h4.5M14 12h4.5M6 16.5h12.5"/></svg><span>Resume</span></a>
+        <a href="#portfolio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 7.5h19v12h-19zM8.5 7.5v-3h7v3M2.5 13h19"/></svg><span>Portfolio</span></a>
+        <a href="#contact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 5.5h19v13h-19zM3 6l9 7.5L21 6"/></svg><span>Contact</span></a>
+      </nav>
+    </aside>
+    <section class="home">
+      <div>
+        <h1>Yeshwanth <b>Reddy</b></h1>
+        <p><span class="sr">I am a web and mobile app developer</span><span aria-hidden="true">I am a <b id="typed">Developer</b></span></p>
+      </div>
+    </section>
+  </div>
+</div>
+
+<header class="bar noprint">
+  <a href="#home">Yeshwanth <b>Reddy</b></a>
+  <nav aria-label="CV sections">
+    <a href="#about">About</a>
+    <a href="#resume">Resume</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <header class="paper">
+    <b>Yeshwanth Reddy</b>
+    <p>Web and mobile app developer</p>
+    <p data-links="plain"></p>
+  </header>
+
+  <section id="about">
+    <h2>About me</h2>
+    <p class="lead">I enjoy building things that are creative and useful: phone apps, the servers behind them and the screens people use all day.</p>
+    <div class="who">
+      <p class="text">I like it best when software moves something real, like power into a car. I take things apart to see how they work, and every project teaches me something I use to build the next one better.</p>
+      <dl class="facts" id="facts">
+        <div><dt>Full name</dt><dd>Thurpu Yeshwanth Reddy</dd></div>
+        <div><dt>Work</dt><dd>Web and mobile apps</dd></div>
+        <div><dt>Building now</dt><dd>EVPulse, an app for charging electric cars</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="does" class="noprint">
+    <h2>What I do</h2>
+    <ul class="glow">
+      <li><h3>Phone apps</h3><p>Flutter apps that stay in step with live data, like chargers going on and off.</p>
+        <div class="pic hands" aria-hidden="true"><img src="/screens/evpulse-home.webp" alt="" width="585" height="1266" loading="lazy"><img src="/screens/evpulse-owner.webp" alt="" width="585" height="1266" loading="lazy"></div></li>
+      <li><h3>Servers</h3><p>FastAPI and Express, with the databases and live connections behind them.</p>
+        <div class="pic log" aria-hidden="true"></div></li>
+      <li><h3>Web apps</h3><p>Dashboards and shops in React, laid out so the next step is easy to find.</p>
+        <div class="pic desk" aria-hidden="true"><img src="/screens/astraflow.webp" alt="" width="1440" height="900" loading="lazy"></div></li>
+      <li><h3>3D on the web</h3><p>Cars you can repaint and houses you can walk through, made with Three.js and WebGL.</p>
+        <div class="pic car" data-sculpture="car" aria-hidden="true"></div></li>
+    </ul>
+  </section>
+
+  <section id="resume">
+    <div class="top noprint"><h2>Resume</h2><button class="button" id="save" type="button">Save as PDF</button></div>
+    <div class="cols">
+      <div class="side">
+        <div id="education" hidden><h3>Education</h3></div>
+        <h3>Skills<i> and where I used them</i></h3>
+        <p class="hint noprint" aria-live="polite">Pick one to light up where I used it.</p>
+        <dl class="skills">
+          <div><dt><button type="button" aria-pressed="false">Flutter</button></dt><dd>EVPulse</dd></div>
+          <div><dt><button type="button" aria-pressed="false">React</button></dt><dd>Autoverse, Astraflow, Aparna Aura</dd></div>
+          <div><dt><button type="button" aria-pressed="false">Three.js</button></dt><dd>Autoverse</dd></div>
+          <div><dt><button type="button" aria-pressed="false">WebGL 2, MapLibre</button></dt><dd>AR Architects</dd></div>
+          <div><dt><button type="button" aria-pressed="false">HTML, CSS, JavaScript</button></dt><dd>AR Architects, Cozy Bean</dd></div>
+          <div><dt><button type="button" aria-pressed="false">Python, FastAPI</button></dt><dd>EVPulse, Vennela</dd></div>
+          <div><dt><button type="button" aria-pressed="false">Express, Prisma</button></dt><dd>Autoverse</dd></div>
+          <div><dt><button type="button" aria-pressed="false">PostgreSQL</button></dt><dd>EVPulse</dd></div>
+          <div><dt><button type="button" aria-pressed="false">WebSockets, OCPP</button></dt><dd>EVPulse</dd></div>
+          <div><dt><button type="button" aria-pressed="false">Tailwind, Recharts</button></dt><dd>Astraflow</dd></div>
+        </dl>
+      </div>
+      <div class="jobs">
+        <h3>Projects</h3>
+        <article>
+          <h4><button type="button">EVPulse</button></h4><p class="kind">Electric car charging app and platform</p>
+          <div class="more"><div>
+            <ul>
+              <li>Drivers find a charger, start a session and see what it costs. Station owners get live status, faults and revenue.</li>
+              <li>Scores each charger's reliability from successful sessions (70%), uptime (20%) and staying in contact (10%).</li>
+              <li>Speaks OCPP 1.6J, the protocol real chargers use, and is tested against a charger simulator I built. Not publicly released yet.</li>
+            </ul>
+            <p class="stack">Flutter, FastAPI, PostgreSQL, WebSockets, OCPP 1.6J</p>
+          </div></div>
+        </article>
+        <article>
+          <h4><button type="button">Vennela</button></h4><p class="kind">AI phone agent and office app</p>
+          <div class="more"><div>
+            <ul>
+              <li>Built for a driving licence and vehicle registration office in Hyderabad. The agent is designed for calls in Telugu, Hindi and English, and always says it is an AI.</li>
+              <li>Each call is meant to end as a new request, a callback or a clear answer, in an office app designed to replace paper notebooks.</li>
+              <li>Document scans are kept encrypted. The voice itself runs on an outside platform.</li>
+            </ul>
+            <p class="stack">Python, FastAPI</p>
+          </div></div>
+        </article>
+        <article>
+          <h4><button type="button">AR Architects</button></h4><p class="kind">Website for an architecture studio in Hyderabad</p>
+          <div class="more"><div>
+            <ul>
+              <li>Visitors walk through seven rooms and a two-floor villa in 3D, find projects on a globe and build a design brief to send to the studio.</li>
+              <li>Live now. The villa is a concept, the projects on the globe are samples and the gallery pictures are AI-generated.</li>
+            </ul>
+            <p class="stack">HTML, CSS, JavaScript, WebGL 2, MapLibre</p>
+          </div></div>
+        </article>
+        <article>
+          <h4><button type="button">Autoverse</button></h4><p class="kind">3D car showroom</p>
+          <div class="more"><div>
+            <ul><li>Visitors choose the paint, wheels and interior, and see the car change in 3D. Prices and showrooms are samples.</li></ul>
+            <p class="stack">React, Three.js, Express, Prisma</p>
+          </div></div>
+        </article>
+        <article>
+          <h4><button type="button">Astraflow</button></h4><p class="kind">Shop dashboard</p>
+          <div class="more"><div>
+            <ul><li>Sales, stock, customers and the thing that needs attention first, all on one screen. Runs on sample data.</li></ul>
+            <p class="stack">React, Tailwind, Recharts, Framer Motion</p>
+          </div></div>
+        </article>
+        <article>
+          <h4><button type="button">Aparna Aura</button></h4><p class="kind">Online jewellery shop, made with Charan</p>
+          <div class="more"><div>
+            <ul><li>I worked on how the shop looks. It is live, with accounts, search and payments.</li></ul>
+            <p class="stack">React</p>
+          </div></div>
+        </article>
+        <article>
+          <h4><button type="button">Cozy Bean</button></h4><p class="kind">Coffee house website</p>
+          <div class="more"><div>
+            <ul><li>A menu, photos and a cart on a single page, in one file.</li></ul>
+            <p class="stack">HTML, CSS, JavaScript</p>
+          </div></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="portfolio" class="noprint">
+    <div class="stage">
+      <h2>Portfolio</h2>
+      <ol>
+        <li>
+          <div class="stand"><div class="mirrored"><img src="/screens/evpulse-owner.webp" alt="EVPulse owner screen with chargers, faults and revenue" width="585" height="1266" loading="lazy"><img src="/screens/evpulse-home.webp" alt="EVPulse home screen with a charging station nearby" width="585" height="1266" loading="lazy"></div></div>
+          <div class="plate"><h3>EVPulse</h3><p>Electric car charging</p></div>
+        </li>
+        <li>
+          <div class="stand"><div class="mirrored"><img src="/screens/vennela.webp" alt="Vennela office app with callbacks for the day" width="1440" height="900" loading="lazy"><img src="/screens/vennela-phone.webp" alt="Vennela on a phone, with what the agent says on calls" width="600" height="1298" loading="lazy"></div></div>
+          <div class="plate"><h3>Vennela</h3><p>AI phone agent and office app</p></div>
+        </li>
+        <li>
+          <div class="stand"><div class="mirrored"><img src="/screens/ar-architects.webp" alt="AR Architects home page with a villa at dusk" width="1440" height="900" loading="lazy"><img src="/screens/ar-tour.webp" alt="Interior tour of a house in 3D, on a phone" width="600" height="1298" loading="lazy"></div></div>
+          <div class="plate"><h3>AR Architects</h3><p>Architecture studio with 3D house tours</p><a class="button" href="https://ar-architects.vercel.app" target="_blank" rel="noopener">Visit the site</a></div>
+        </li>
+        <li>
+          <div class="stand"><div class="mirrored"><div class="car" data-sculpture="car" role="img" aria-label="A blue electric car from Autoverse, turning"></div></div></div>
+          <div class="plate"><h3>Autoverse</h3><p>3D car showroom</p><a class="button" href="https://github.com/dell93478-del/auto" target="_blank" rel="noopener">See the code</a></div>
+        </li>
+        <li>
+          <div class="stand"><div class="mirrored"><img src="/screens/astraflow.webp" alt="Astraflow dashboard with sales and stock" width="1440" height="900" loading="lazy"></div></div>
+          <div class="plate"><h3>Astraflow</h3><p>Shop dashboard</p><a class="button" href="demos/astraflow/index.html" target="_blank" rel="noopener">Open the demo</a></div>
+        </li>
+        <li>
+          <div class="stand"><div class="mirrored"><img src="/screens/aparna-aura.webp" alt="Aparna Aura jewellery shop on a phone" width="600" height="1298" loading="lazy"></div></div>
+          <div class="plate"><h3>Aparna Aura</h3><p>Jewellery shop, made with Charan</p><a class="button" href="https://aparna-aura.vercel.app" target="_blank" rel="noopener">Visit the shop</a></div>
+        </li>
+        <li>
+          <div class="stand"><div class="mirrored"><img src="/screens/cozy-bean.webp" alt="Cozy Bean coffee house page on a phone" width="600" height="1298" loading="lazy"></div></div>
+          <div class="plate"><h3>Cozy Bean</h3><p>Coffee house website</p><a class="button" href="demos/cozy-bean/index.html" target="_blank" rel="noopener">Open the cafe</a></div>
+        </li>
+      </ol>
+      <div class="turn">
+        <button type="button" id="prev" aria-label="Previous project"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
+        <button type="button" id="next" aria-label="Next project"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="noprint">
+    <div class="ring">
+      <h2>Contact me</h2>
+      <p>Have something that should exist? Tell me about it.</p>
+      <div class="links" data-links="big"></div>
+    </div>
+    <footer>
+      <p>Customers and shop figures shown are made up, and the villa is a concept. Audi e-tron GT model by gbarzu, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, repainted and rendered. Charging station photo by <a href="https://unsplash.com/photos/a-blue-car-is-parked-at-a-gas-station-Ywfh8dNrr1I">YRKA PICTURED</a>.</p>
+      <a href="../Yeshwanth-Portfolio/">See the 3D site</a>
+    </footer>
+  </section>
+</main>
+<script type="module" src="/src/cv.js"></script>
+</body>
+</html>
